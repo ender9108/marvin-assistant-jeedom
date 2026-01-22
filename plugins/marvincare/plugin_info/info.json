@@ -1,0 +1,18 @@
+{
+  "id": "marvincare",
+  "name": "Marvin Care Smart Heat",
+  "description": {
+    "fr_FR": "Optimisation intelligente du chauffage - Économisez jusqu'à 25%",
+    "en_US": "Intelligent heating optimization - Save up to 25%",
+    "de_DE": "Intelligente Heizungsoptimierung - Sparen Sie bis zu 25%"
+  },
+  "licence": "AGPL",
+  "author": "Marvin Care",
+  "require": "4.4",
+  "version": "1.0.0",
+  "category": "heating",
+  "hasDependency": false,
+  "hasOwnDeamon": false,
+  "documentation": "https://docs.marvin-care.com/integrations/jeedom",
+  "changelog": "https://docs.marvin-care.com/integrations/jeedom/changelog"
+}

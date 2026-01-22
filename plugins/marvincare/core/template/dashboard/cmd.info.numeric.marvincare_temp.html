@@ -1,0 +1,93 @@
+<div class="cmd marvincare-temp #history#"
+     data-type="info"
+     data-subtype="numeric"
+     data-cmd_id="#id#"
+     data-version="#version#">
+
+    <div class="marvincare-temp-widget">
+        <div class="temp-icon">
+            <i class="fas fa-thermometer-half"></i>
+        </div>
+        <div class="temp-content">
+            <span class="temp-name">#name#</span>
+            <span class="temp-value">#state# #unite#</span>
+        </div>
+    </div>
+</div>
+
+<style>
+.marvincare-temp-widget {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    color: white;
+    min-width: 120px;
+}
+
+.marvincare-temp-widget .temp-icon {
+    font-size: 24px;
+    margin-right: 10px;
+    opacity: 0.9;
+}
+
+.marvincare-temp-widget .temp-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.marvincare-temp-widget .temp-name {
+    display: block;
+    font-size: 11px;
+    opacity: 0.8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100px;
+}
+
+.marvincare-temp-widget .temp-value {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Variantes de couleur selon température */
+.marvincare-temp-widget.cold {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.marvincare-temp-widget.warm {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.marvincare-temp-widget.hot {
+    background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+}
+
+/* Mode sombre */
+[data-theme="dark"] .marvincare-temp-widget {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+</style>
+
+<script>
+(function() {
+    var cmdId = '#id#';
+    var value = parseFloat('#state#');
+    var widget = document.querySelector('.cmd[data-cmd_id="' + cmdId + '"] .marvincare-temp-widget');
+
+    if (widget && !isNaN(value)) {
+        widget.classList.remove('cold', 'warm', 'hot');
+        if (value < 15) {
+            widget.classList.add('cold');
+        } else if (value > 30) {
+            widget.classList.add('hot');
+        } else if (value > 22) {
+            widget.classList.add('warm');
+        }
+    }
+})();
+</script>

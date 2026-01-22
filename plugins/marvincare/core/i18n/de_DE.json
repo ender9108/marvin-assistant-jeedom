@@ -1,0 +1,91 @@
+{
+  "plugins": {
+    "marvincare": {
+      "title": "Marvin Care Smart Heat",
+
+      "configuration": {
+        "title": "Konfiguration",
+        "api_key": "API-Lizenzschlüssel",
+        "api_key_placeholder": "mc_live_xxxxxxxxxxxx",
+        "api_key_help": "Schlüssel unter Marvin Care > Einstellungen > Integrationen",
+        "test_connection": "Verbindung testen",
+        "connection_success": "Verbindung erfolgreich",
+        "connection_failed": "Verbindung fehlgeschlagen",
+        "refresh_interval": "Aktualisierungsintervall",
+        "enable_sensors": "Sensorsync aktivieren",
+        "notification_cmd": "Benachrichtigungsbefehl",
+        "notify_optimization": "Optimierungen melden",
+        "notify_alerts": "Kritische Alarme melden"
+      },
+
+      "health": {
+        "title": "Gesundheit",
+        "api_status": "API-Status",
+        "subscription": "Abonnement",
+        "last_sync": "Letzte Synchronisierung",
+        "status_ok": "OK",
+        "status_error": "Fehler"
+      },
+
+      "commands": {
+        "supply_temperature": "Vorlauftemperatur",
+        "return_temperature": "Rücklauftemperatur",
+        "outdoor_temperature": "Außentemperatur",
+        "dhw_temperature": "Warmwassertemperatur",
+        "burner_power": "Brennerleistung",
+        "heating_curve_slope": "Heizkurven-Steilheit",
+        "heating_curve_shift": "Heizkurven-Parallelverschiebung",
+        "operating_mode": "Betriebsmodus",
+        "heating_active": "Heizung aktiv",
+        "dhw_active": "Warmwasser aktiv",
+        "connected": "Verbunden",
+        "optimization_pending": "Optimierung ausstehend",
+        "alert_active": "Alarm aktiv",
+        "consumption_today": "Verbrauch heute",
+        "consumption_month": "Verbrauch Monat",
+        "savings_euro_month": "Einsparungen € Monat",
+        "savings_co2_month": "CO2 eingespart Monat",
+        "savings_percent": "Einsparungen %",
+        "refresh": "Aktualisieren",
+        "set_mode": "Modus einstellen",
+        "apply_optimization": "Optimierung anwenden"
+      },
+
+      "modes": {
+        "auto": "Auto",
+        "eco": "Eco",
+        "comfort": "Komfort",
+        "away": "Abwesend",
+        "vacation": "Urlaub"
+      },
+
+      "sensors": {
+        "title": "Temperatursensoren",
+        "mapping_title": "Sensorkonfiguration",
+        "room_types": {
+          "living_room": "Wohnzimmer",
+          "bedroom": "Schlafzimmer",
+          "kitchen": "Küche",
+          "bathroom": "Badezimmer",
+          "office": "Büro",
+          "hallway": "Flur",
+          "outdoor": "Außen",
+          "other": "Andere"
+        }
+      },
+
+      "panel": {
+        "consumption_chart": "Gasverbrauch",
+        "savings_euro_chart": "Erzielte Einsparungen",
+        "savings_co2_chart": "Umweltauswirkung"
+      },
+
+      "errors": {
+        "invalid_api_key": "Ungültiger API-Schlüssel",
+        "connection_failed": "Verbindung fehlgeschlagen",
+        "subscription_expired": "Abonnement abgelaufen",
+        "rate_limit": "API-Ratenlimit erreicht"
+      }
+    }
+  }
+}
